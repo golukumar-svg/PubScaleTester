@@ -1,0 +1,5 @@
+-keep class com.pubscale.sdkone.offerwall.** {*;}
+-keep class com.pubscale.caterpillar.analytics.** {*;}
+-keep,allowobfuscation,allowshrinking class kotlin.coroutines.Continuation
+-keep,allowobfuscation,allowshrinking interface retrofit2.Call
+-keep,allowobfuscation,allowshrinking class retrofit2.Response
