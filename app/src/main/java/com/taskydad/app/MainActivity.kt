@@ -15,8 +15,8 @@ import com.pubscale.sdkone.offerwall.OfferWall
 import com.pubscale.sdkone.offerwall.OfferWallConfig
 import com.pubscale.sdkone.offerwall.models.OfferWallListener
 import com.pubscale.sdkone.offerwall.models.Reward
-import com.pubscale.sdkone.offerwall.OfferWallInitListener
-import com.pubscale.sdkone.offerwall.models.InitError
+import com.pubscale.sdkone.offerwall.models.OfferWallInitListener
+import com.pubscale.sdkone.offerwall.models.errors.InitError
 
 private const val TAG = "PubScaleTester"
 private const val DEFAULT_APP_ID = "23066415"
